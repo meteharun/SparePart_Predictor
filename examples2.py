@@ -61,7 +61,7 @@ def contains_admin(users):
 # ------------------------- EXAMPLE 9 -----------------------------
 # Uses equality instead of identity
 def is_zero(value):
-    return value == 0
+    return value is 0
 
 
 # ------------------------- EXAMPLE 10 ----------------------------
